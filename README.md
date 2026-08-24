@@ -1,16 +1,57 @@
-# React + Vite
+# 🤖 AURA OS — AI Agent Workspace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### ✨ Your Personal AI-Powered Productivity & Development Workspace
 
-Currently, two official plugins are available:
+> 💡 AURA OS is a modern AI workspace that combines an AI Chat Agent, Task Manager, Smart Notes, Code Sandbox, and Document Builder into one futuristic application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**AURA OS** is an AI-powered productivity and development workspace designed to bring multiple everyday workflows into a single application.
 
-## Expanding the ESLint configuration
+Instead of switching between different applications for chatting with AI, managing tasks, writing notes, experimenting with code, and creating documents, AURA OS combines everything into one unified workspace.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The application provides:
+
+💬 AI Chat Agent  
+✅ Task Manager  
+📝 Smart Notes  
+💻 Code Sandbox  
+📄 Document Builder  
+⚙️ Settings & Personalization
+
+The application is built using **React** and **Vite**, with a modern component-based architecture.
+
+---
+
+# ✨ Features
+
+## 🤖 AI Chat Agent
+
+The AI Chat Agent is the central part of AURA OS.
+
+It provides an interface for interacting with an AI assistant and can work with the other productivity modules.
+
+The assistant can help with:
+
+- 💬 General conversations
+- 🧠 AI-assisted tasks
+- 📝 Creating notes
+- ✅ Creating tasks
+- 💻 Working with code
+- 📄 Creating documents
+- 🔄 Managing workspace actions
+
+The agent can interact with other parts of the application through shared application state.
+
+---
+
+# 🔑 Gemini API Integration
+
+AURA OS supports configuring a Gemini API key from the Settings panel.
+
+The API key is stored locally in the browser using:
+
+```text
+localStorage
